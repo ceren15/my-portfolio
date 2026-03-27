@@ -1,3 +1,40 @@
+# MyPortfolio
+
+Next.js (App Router) + Tailwind + Clerk + Prisma(Postgres) + Three.js/R3F portföy iskeleti.
+
+## Sayfalar
+- `/`: Hero + 3D “gözler imleci takip etsin” demo
+- `/projects`: Proje listesi (Prisma)
+- `/experience`: Deneyim listesi (Prisma)
+- `/comments`: Clerk login + yorum yazma + yorum listesi (Prisma)
+- `/chat`: AI chatbot (OpenAI)
+
+## Kurulum (PowerShell)
+```powershell
+cd c:\Users\Asus\VisualStudioCode\MyPortfolio\my-portfolio
+npm install
+```
+
+## Ortam Değişkenleri
+`.env.example` dosyasını `.env` olarak kopyalayıp doldur.
+
+Gerekli:
+- `DATABASE_URL` (PostgreSQL)
+- `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`
+- `CLERK_SECRET_KEY`
+- `GOOGLE_GENERATIVE_AI_API_KEY` (Gemini chatbot için)
+
+## Prisma (DB hazır olunca)
+PostgreSQL çalışır durumdayken:
+```powershell
+npx prisma migrate dev --name init
+```
+
+## Çalıştırma
+```powershell
+npm run dev
+```
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
